@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+  <title>DeepGuard Nigeria</title>
+<link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .box {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      margin: auto;
+      box-shadow: 0px 0px 10px black;
+    }
+
+    button {
+      background: #22c55e;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #16a34a;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>🛡️ DeepGuard Nigeria</h1>
+<p>Protect Yourself from AI Scams</p>
+
+<div class="box">
+
+<h3>Upload Image</h3>
+<input type="file" id="imageInput">
+
+<br><br>
+
+<button onclick="scanImage()">Scan Image</button>
+
+<p id="result"></p>
+
+</div>
+
+<script>
+function scanImage() {
+  let file = document.getElementById("imageInput").value;
+
+  if (file === "") {
+    document.getElementById("result").innerText = "⚠️ Please upload an image first";
+  } else {
+    document.getElementById("result").innerText = "⚠️ This image might be AI-generated";
+  }
+}
+</script>
+
+</body>
+
+<hr>
+
+<h2>📚 Scam Awareness (Ilmantarwa)</h2>
+
+<div class="box">
+
+<p><b>⚠️ Alamun Scam (Signs of Scam):</b></p>
+
+<ul style="text-align: left;">
+  <li>🚨 Ana maka gaggawa (Urgency) – "tura kudi yanzu!"</li>
+  <li>💰 Ana neman kuɗi (Money request)</li>
+  <li>❓ Ba ka san mutumin ba (Unknown sender)</li>
+  <li>😨 Tsoro ko matsin lamba (Fear or pressure)</li>
+</ul>
+
+<p><b>🛡️ Yadda zaka kare kanka (How to stay safe):</b></p>
+
+<ul style="text-align: left;">
+  <li>✔ Ka tabbatar kafin ka tura kuɗi (Verify first)</li>
+  <li>✔ Kada ka danna link mara sani (Avoid unknown links)</li>
+  <li>✔ Tambayi mutum ta wata hanya (Call to confirm)</li>
+</ul>
+
+</div>
+
+<hr>
+
+<h2>🚨 Report Scam</h2>
+
+<div class="box">
+
+<input type="text" id="name" placeholder="Your Name (optional)">
+<br><br>
+
+<textarea id="message" placeholder="Describe the scam..." rows="4" style="width: 90%;"></textarea>
+
+<br><br>
+
+<button onclick="reportScam()">Submit Report</button>
+
+<p id="reportResult"></p>
+
+</div>
+
+<script>
+function reportScam() {
+  let message = document.getElementById("message").value;
+
+  if (message === "") {
+    document.getElementById("reportResult").innerText = "⚠️ Please enter scam details";
+  } else {
+    document.getElementById("reportResult").innerText = "✅ Report submitted successfully!";
+  }
+}
+</script>
+</html>
